@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 🔵 PRIMARY ACTION COLOR (Blue #1976D2) -->
+    <color name="primary">#1976D2</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#BBDEFB</color>
+    <color name="accent">#1976D2</color> <!-- Blue is the primary action -->
+
+    <!-- ⚪ BACKGROUNDS -->
+    <color name="background">#FFFFFF</color> <!-- Pure White -->
+    <color name="surface">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- 🔤 TYPOGRAPHY COLORS -->
+    <color name="text_primary">#000000</color> <!-- Black: Titles & Headings -->
+    <color name="text_secondary">#444444</color> <!-- Dark Grey: Body & Subtitles -->
+    <color name="text_hint">#757575</color> <!-- Grey: Input Hints/Labels (Default) -->
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- 🟢 SUCCESS / POSITIVE STATE (Green #2E7D32) -->
+    <color name="success">#2E7D32</color>
+    <color name="action_success">#2E7D32</color>
+
+    <!-- 🔴 DANGER / ERROR STATE (Red #D32F2F) -->
+    <color name="error">#D32F2F</color>
+    <color name="action_danger">#D32F2F</color>
+
+    <!-- 🟡 WARNING / PENDING STATE -->
+    <color name="warning">#FFA000</color> <!-- Amber 700 -->
+    <color name="action_warning">#FFA000</color>
+
+    <!-- 🟦 INPUT FIELDS -->
+    <color name="input_background">#FFFFFF</color>
+    <color name="input_stroke">#BDBDBD</color> <!-- Light Grey Border -->
+    <color name="input_stroke_focused">#1976D2</color> <!-- Blue Focused Border -->
+    <color name="input_icon">#757575</color> <!-- Grey Icons -->
+
+    <!-- 📊 STATUS INDICATORS (Strict Mapping) -->
+    <color name="status_submitted">#1976D2</color> <!-- Blue -->
+    <color name="status_under_review">#F57C00</color> <!-- Orange -->
+    <color name="status_in_progress">#FFA000</color> <!-- Amber -->
+    <color name="status_resolved">#2E7D32</color> <!-- Green -->
+    <color name="status_closed">#616161</color> <!-- Grey -->
+    <color name="status_rejected">#D32F2F</color> <!-- Red -->
+
+    <!-- 🏷️ PRIORITY LEVELS -->
+    <color name="priority_low">#2E7D32</color>
+    <color name="priority_medium">#FFA000</color>
+    <color name="priority_high">#F57C00</color>
+    <color name="priority_urgent">#D32F2F</color>
+
+    <!-- 🛠️ UTILITY -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="border">#E0E0E0</color>
+    <color name="info">#1976D2</color>
+</resources>

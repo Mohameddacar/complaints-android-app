@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">Complaint System</string>
+    
+    <!-- Common -->
+    <string name="submit">Submit</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="logout">Logout</string>
+    <string name="loading">Loading…</string>
+    
+    <!-- Login Screen -->
+    <string name="login">Login</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="dont_have_account">Don\'t have an account? Sign up</string>
+    <string name="login_success">Login successful</string>
+    <string name="login_failed">Invalid email or password</string>
+    
+    <!-- Signup Screen -->
+    <string name="signup">Sign Up</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="address">Address</string>
+    <string name="role">Role</string>
+    <string name="department">Department</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="signup_success">Account created successfully</string>
+    <string name="email_exists">Email already registered</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard">Dashboard</string>
+    <string name="total_complaints">Total Complaints</string>
+    <string name="pending_complaints">Pending</string>
+    <string name="resolved_complaints">Resolved</string>
+    <string name="create_complaint">Create Complaint</string>
+    <string name="my_complaints">My Complaints</string>
+    <string name="assigned_complaints">Assigned Complaints</string>
+    
+    <!-- Create Complaint -->
+    <string name="title">Title</string>
+    <string name="description">Description</string>
+    <string name="category">Category</string>
+    <string name="location">Location</string>
+    <string name="priority">Priority</string>
+    <string name="select_category">Select Category</string>
+    <string name="select_priority">Select Priority</string>
+    <string name="complaint_created">Complaint submitted successfully</string>
+    
+    <!-- Complaint Details -->
+    <string name="complaint_details">Complaint Details</string>
+    <string name="reference_number">Reference Number</string>
+    <string name="status">Status</string>
+    <string name="submitted_by">Submitted By</string>
+    <string name="assigned_to">Assigned To</string>
+    <string name="created_at">Created At</string>
+    <string name="update_status">Update Status</string>
+    <string name="assign_official">Assign Official</string>
+    <string name="add_comment">Add Comment</string>
+    <string name="comments">Comments</string>
+    
+    <!-- Validation Messages -->
+    <string name="error_empty_field">This field is required</string>
+    <string name="error_invalid_email">Invalid email format</string>
+    <string name="error_weak_password">Password must be at least 6 characters</string>
+    <string name="error_invalid_phone">Invalid phone number</string>
+    
+    <!-- SDG Message -->
+    <string name="sdg_tagline">Supporting SDG 16: Peace, Justice, and Strong Institutions</string>
+</resources>
